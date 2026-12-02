@@ -1,4 +1,4 @@
-package DaoNaidikhega;
+package DaoNaiDikhega;
 
 public interface DaoInterface {
 

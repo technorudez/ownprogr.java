@@ -1,13 +1,12 @@
 package config;
-import config.baarbaar;
 
 public class common {
 
     public static String check(String label,String regex,String err)
     {
-        while (True) {
+        while (true) {
             System.out.println("enter"+label);
-            String sab = Constant.sc.nextLine();
+            String sab = baarbaar.sc.nextLine();
             if(!sab.matches(regex))//direct method hai no need to import re
             {
                 System.err.println(err);
